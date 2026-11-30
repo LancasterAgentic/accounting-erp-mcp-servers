@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "quickbooks": {
+      "url": "https://api.universalmcp.app/mcp/quickbooks"
+    },
+    "xero": {
+      "url": "https://api.universalmcp.app/mcp/xero"
+    },
+    "netsuite": {
+      "url": "https://api.universalmcp.app/mcp/netsuite"
+    }
+  }
+}
