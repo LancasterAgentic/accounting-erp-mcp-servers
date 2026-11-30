@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "quickbooks": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/quickbooks"
+    },
+    "xero": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/xero"
+    },
+    "netsuite": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/netsuite"
+    }
+  }
+}
