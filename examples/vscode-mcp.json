@@ -8,13 +8,13 @@
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/quickbooks"
     },
+    "stripe": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/stripe"
+    },
     "xero": {
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/xero"
-    },
-    "netsuite": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/netsuite"
     }
   }
 }

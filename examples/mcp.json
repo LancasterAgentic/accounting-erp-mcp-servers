@@ -6,11 +6,11 @@
     "quickbooks": {
       "url": "https://api.universalmcp.app/mcp/quickbooks"
     },
+    "stripe": {
+      "url": "https://api.universalmcp.app/mcp/stripe"
+    },
     "xero": {
       "url": "https://api.universalmcp.app/mcp/xero"
-    },
-    "netsuite": {
-      "url": "https://api.universalmcp.app/mcp/netsuite"
     }
   }
 }
