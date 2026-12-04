@@ -1,19 +1,19 @@
-# Accounting & ERP MCP Servers for ChatGPT, Claude & Gemini (22,669 Software Tools)
+# Accounting & ERP MCP Servers for ChatGPT, Claude & Gemini (32,464 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **22,669 cloud accounting, general ledger, ERP, bookkeeping, tax, and invoicing software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **32,464 cloud accounting, general ledger, ERP, bookkeeping, tax, and invoicing software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,103 +40,144 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 22,669 Accounting & ERP MCP Servers (91 Shards)
+## Browse All 32,464 Accounting & ERP MCP Servers (132 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 254 | `! Homepage` to `Accessify` | 60.0 KB | [Browse 254 Tools](./stacks/part-001.md) |
-| **Part 002** | 251 | `accessiweb.it` to `advantX Solutions` | 60.0 KB | [Browse 251 Tools](./stacks/part-002.md) |
-| **Part 003** | 251 | `Advapay` to `aiagencynet AI search visibility check` | 60.2 KB | [Browse 251 Tools](./stacks/part-003.md) |
-| **Part 004** | 250 | `AIAgens` to `Alkacon OCEE` | 60.0 KB | [Browse 250 Tools](./stacks/part-004.md) |
-| **Part 005** | 252 | `Alkera AI` to `Antaris Analytics` | 60.1 KB | [Browse 252 Tools](./stacks/part-005.md) |
-| **Part 006** | 254 | `ANTE` to `Archema Labs` | 60.1 KB | [Browse 254 Tools](./stacks/part-006.md) |
-| **Part 007** | 249 | `Archi` to `Athena AI-GOS` | 60.1 KB | [Browse 249 Tools](./stacks/part-007.md) |
-| **Part 008** | 252 | `AthenaOS` to `avirat.ai Platform` | 60.0 KB | [Browse 252 Tools](./stacks/part-008.md) |
-| **Part 009** | 252 | `Aviron` to `Bawbel` | 60.0 KB | [Browse 252 Tools](./stacks/part-009.md) |
-| **Part 010** | 246 | `Baxter Planning` to `BillingNow` | 60.1 KB | [Browse 246 Tools](./stacks/part-010.md) |
-| **Part 011** | 250 | `BillingPlatform` to `BlueGrace Logistics` | 60.0 KB | [Browse 250 Tools](./stacks/part-011.md) |
-| **Part 012** | 251 | `BlueJar` to `BrightMove` | 60.0 KB | [Browse 251 Tools](./stacks/part-012.md) |
-| **Part 013** | 250 | `Brightpearl (Sage)` to `Cais Ai` | 60.0 KB | [Browse 250 Tools](./stacks/part-013.md) |
-| **Part 014** | 250 | `Caisibo` to `Causal` | 60.0 KB | [Browse 250 Tools](./stacks/part-014.md) |
-| **Part 015** | 250 | `CauseWell` to `Cherrywork Digital Applications` | 60.2 KB | [Browse 250 Tools](./stacks/part-015.md) |
-| **Part 016** | 248 | `Chert` to `clickworker.com` | 60.1 KB | [Browse 248 Tools](./stacks/part-016.md) |
-| **Part 017** | 249 | `ClickzProtect` to `CoEnterprise` | 60.0 KB | [Browse 249 Tools](./stacks/part-017.md) |
-| **Part 018** | 245 | `Cofers` to `Conservis (now Traction Ag)` | 60.1 KB | [Browse 245 Tools](./stacks/part-018.md) |
-| **Part 019** | 247 | `Consig360` to `Cpa 360` | 60.1 KB | [Browse 247 Tools](./stacks/part-019.md) |
-| **Part 020** | 247 | `CPA Buddy` to `CXO Control Tower` | 60.1 KB | [Browse 247 Tools](./stacks/part-020.md) |
-| **Part 021** | 252 | `Cyabra` to `Day's Développement` | 60.1 KB | [Browse 252 Tools](./stacks/part-021.md) |
-| **Part 022** | 254 | `Day.io` to `DGTAX` | 60.2 KB | [Browse 254 Tools](./stacks/part-022.md) |
-| **Part 023** | 246 | `DharaIQ` to `DocPresenter` | 60.1 KB | [Browse 246 Tools](./stacks/part-023.md) |
-| **Part 024** | 249 | `Docs Made Easy` to `DynamicPoint` | 60.0 KB | [Browse 249 Tools](./stacks/part-024.md) |
-| **Part 025** | 250 | `Dynamics 365 E` to `Edilogic` | 60.2 KB | [Browse 250 Tools](./stacks/part-025.md) |
-| **Part 026** | 249 | `EDISA` to `emiGB` | 60.1 KB | [Browse 249 Tools](./stacks/part-026.md) |
-| **Part 027** | 246 | `EMiR Software` to `Ergocure` | 60.1 KB | [Browse 246 Tools](./stacks/part-027.md) |
-| **Part 028** | 251 | `Ergonis Software` to `Evoliz` | 60.2 KB | [Browse 251 Tools](./stacks/part-028.md) |
-| **Part 029** | 250 | `Evollin` to `FacturaONE` | 60.0 KB | [Browse 250 Tools](./stacks/part-029.md) |
-| **Part 030** | 251 | `FacturaScripts` to `Filepad` | 60.1 KB | [Browse 251 Tools](./stacks/part-030.md) |
-| **Part 031** | 249 | `FilePulse` to `Fleet Maintenance & Operations Software` | 60.1 KB | [Browse 249 Tools](./stacks/part-031.md) |
-| **Part 032** | 252 | `Fleet Maintenance Management Software` to `ForgeOne CRM` | 60.2 KB | [Browse 252 Tools](./stacks/part-032.md) |
-| **Part 033** | 251 | `Forgepoint` to `Fyxpro` | 60.2 KB | [Browse 251 Tools](./stacks/part-033.md) |
-| **Part 034** | 253 | `Fácil > Home` to `Gimbla` | 60.0 KB | [Browse 253 Tools](./stacks/part-034.md) |
-| **Part 035** | 251 | `GimBooks` to `Greadme` | 60.0 KB | [Browse 251 Tools](./stacks/part-035.md) |
-| **Part 036** | 248 | `Great Question` to `Harmony IT - ERP & CRM Experts` | 60.0 KB | [Browse 248 Tools](./stacks/part-036.md) |
-| **Part 037** | 253 | `Harpoon` to `Hookmetry` | 60.1 KB | [Browse 253 Tools](./stacks/part-037.md) |
-| **Part 038** | 253 | `Hooky` to `Iceberg Data Lab` | 60.0 KB | [Browse 253 Tools](./stacks/part-038.md) |
-| **Part 039** | 253 | `iCertifi` to `Inflo` | 60.1 KB | [Browse 253 Tools](./stacks/part-039.md) |
-| **Part 040** | 247 | `InflowSheet` to `Intellency` | 59.9 KB | [Browse 247 Tools](./stacks/part-040.md) |
-| **Part 041** | 245 | `IntelleWings` to `Ioka` | 60.0 KB | [Browse 245 Tools](./stacks/part-041.md) |
-| **Part 042** | 252 | `IOMesh` to `JITbase` | 59.9 KB | [Browse 252 Tools](./stacks/part-042.md) |
-| **Part 043** | 254 | `Jitera: AI Context Platform` to `Keep` | 60.1 KB | [Browse 254 Tools](./stacks/part-043.md) |
-| **Part 044** | 253 | `Keep Aware` to `Komutel` | 60.0 KB | [Browse 253 Tools](./stacks/part-044.md) |
-| **Part 045** | 252 | `Komyosys` to `LawGro` | 60.1 KB | [Browse 252 Tools](./stacks/part-045.md) |
-| **Part 046** | 251 | `LawnPilot Pro` to `LilyPad Applications` | 60.1 KB | [Browse 251 Tools](./stacks/part-046.md) |
-| **Part 047** | 251 | `LimaCharlie` to `LRS Pull Printing` | 60.0 KB | [Browse 251 Tools](./stacks/part-047.md) |
-| **Part 048** | 249 | `LSG` to `ManageMore ERP` | 60.0 KB | [Browse 249 Tools](./stacks/part-048.md) |
-| **Part 049** | 248 | `Manager Cloud` to `Mediagenia` | 60.2 KB | [Browse 248 Tools](./stacks/part-049.md) |
-| **Part 050** | 248 | `Medialog` to `MightyFields` | 60.0 KB | [Browse 248 Tools](./stacks/part-050.md) |
-| **Part 051** | 249 | `Migrate` to `Mondoo` | 60.1 KB | [Browse 249 Tools](./stacks/part-051.md) |
-| **Part 052** | 252 | `Mondra` to `MyLinkscan` | 60.2 KB | [Browse 252 Tools](./stacks/part-052.md) |
-| **Part 053** | 253 | `MyMobiForce` to `Network Data Labs` | 60.1 KB | [Browse 253 Tools](./stacks/part-053.md) |
-| **Part 054** | 253 | `Network Leads` to `Noium` | 60.0 KB | [Browse 253 Tools](./stacks/part-054.md) |
-| **Part 055** | 253 | `nokko` to `Obzervr Digital Work Management Solution` | 60.1 KB | [Browse 253 Tools](./stacks/part-055.md) |
-| **Part 056** | 253 | `Occipio` to `OneYukti` | 60.2 KB | [Browse 253 Tools](./stacks/part-056.md) |
-| **Part 057** | 252 | `Onfinity` to `Orataro` | 60.1 KB | [Browse 252 Tools](./stacks/part-057.md) |
-| **Part 058** | 253 | `Oraz Systems` to `Pago Integrate` | 60.0 KB | [Browse 253 Tools](./stacks/part-058.md) |
-| **Part 059** | 250 | `Pagrin` to `PAYS` | 60.0 KB | [Browse 250 Tools](./stacks/part-059.md) |
-| **Part 060** | 249 | `PaySalario` to `PICS.IO` | 60.1 KB | [Browse 249 Tools](./stacks/part-060.md) |
-| **Part 061** | 253 | `Picterra` to `Pool Brain` | 60.1 KB | [Browse 253 Tools](./stacks/part-061.md) |
-| **Part 062** | 247 | `Pool Office Manager` to `Prizma Technologies India` | 60.0 KB | [Browse 247 Tools](./stacks/part-062.md) |
-| **Part 063** | 244 | `pro` to `Pry` | 60.0 KB | [Browse 244 Tools](./stacks/part-063.md) |
-| **Part 064** | 252 | `Pryseflow` to `QuickBillFree` | 60.0 KB | [Browse 252 Tools](./stacks/part-064.md) |
-| **Part 065** | 250 | `QuickBilling` to `Recart` | 60.0 KB | [Browse 250 Tools](./stacks/part-065.md) |
-| **Part 066** | 247 | `Recarya` to `ReportWise` | 60.2 KB | [Browse 247 Tools](./stacks/part-066.md) |
-| **Part 067** | 252 | `Reportworq` to `RK creators` | 60.0 KB | [Browse 252 Tools](./stacks/part-067.md) |
-| **Part 068** | 252 | `RLA Assist` to `SAERP` | 60.1 KB | [Browse 252 Tools](./stacks/part-068.md) |
-| **Part 069** | 249 | `SAFAL` to `School ERP Pro` | 60.1 KB | [Browse 249 Tools](./stacks/part-069.md) |
-| **Part 070** | 248 | `School Management System` to `Senseible` | 60.1 KB | [Browse 248 Tools](./stacks/part-070.md) |
-| **Part 071** | 253 | `Sensia` to `ShiftPilot AI` | 60.2 KB | [Browse 253 Tools](./stacks/part-071.md) |
-| **Part 072** | 250 | `Shikshan Nivesh` to `Singular Soluções` | 60.0 KB | [Browse 250 Tools](./stacks/part-072.md) |
-| **Part 073** | 248 | `Singulr Agent Pulse` to `Smartinfologiks` | 60.2 KB | [Browse 248 Tools](./stacks/part-073.md) |
-| **Part 074** | 248 | `SmartLab Enterprise Software Solution` to `Soltan.fun` | 60.2 KB | [Browse 248 Tools](./stacks/part-074.md) |
-| **Part 075** | 251 | `SolTechnology` to `ssci` | 60.1 KB | [Browse 251 Tools](./stacks/part-075.md) |
-| **Part 076** | 250 | `SSCS` to `Streetlightsoftware` | 60.0 KB | [Browse 250 Tools](./stacks/part-076.md) |
-| **Part 077** | 251 | `STREIT Software` to `Swiss QR Invoice` | 60.0 KB | [Browse 251 Tools](./stacks/part-077.md) |
-| **Part 078** | 254 | `Swiss21.org` to `Tallyfy` | 60.0 KB | [Browse 254 Tools](./stacks/part-078.md) |
-| **Part 079** | 253 | `TallyNexa` to `TeleSign` | 60.2 KB | [Browse 253 Tools](./stacks/part-079.md) |
-| **Part 080** | 246 | `Telesto` to `Throughapps` | 60.0 KB | [Browse 246 Tools](./stacks/part-080.md) |
-| **Part 081** | 254 | `Thunai` to `TracePrep` | 60.1 KB | [Browse 254 Tools](./stacks/part-081.md) |
-| **Part 082** | 251 | `TRACER` to `TrolyPage` | 60.2 KB | [Browse 251 Tools](./stacks/part-082.md) |
-| **Part 083** | 253 | `trong` to `Unicommerce` | 60.0 KB | [Browse 253 Tools](./stacks/part-083.md) |
-| **Part 084** | 253 | `UniConsent` to `Vantix Ticketing` | 60.1 KB | [Browse 253 Tools](./stacks/part-084.md) |
-| **Part 085** | 253 | `Vanuko` to `Veryon` | 60.0 KB | [Browse 253 Tools](./stacks/part-085.md) |
-| **Part 086** | 250 | `Veryswing` to `VoiceBridge AI` | 60.0 KB | [Browse 250 Tools](./stacks/part-086.md) |
-| **Part 087** | 252 | `VoiceGuide IVR` to `Webventures.ai` | 60.2 KB | [Browse 252 Tools](./stacks/part-087.md) |
-| **Part 088** | 250 | `WebWorld.ai` to `Workmate` | 60.0 KB | [Browse 250 Tools](./stacks/part-088.md) |
-| **Part 089** | 255 | `WorkMotion` to `Ycodify` | 60.0 KB | [Browse 255 Tools](./stacks/part-089.md) |
-| **Part 090** | 255 | `YDISTRI` to `Zima Labs Company Brain` | 60.1 KB | [Browse 255 Tools](./stacks/part-090.md) |
-| **Part 091** | 119 | `Zimmet Takip` to `👑 ☜ ᖇᗩᑎKoᒪOgy` | 28.8 KB | [Browse 119 Tools](./stacks/part-091.md) |
+| **Part 001** | 253 | `! Homepage` to `A-Cube API` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 247 | `A-Frame One` to `Accurion` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 249 | `Accurri` to `Adsu` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 248 | `Adszy` to `AgriWebb` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 241 | `Agriwin` to `Airborne Remote Sensing & Aerial Inspection` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 248 | `Airbrx` to `all4cad` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 250 | `allaboutapps` to `Anaclia` | 60.0 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 248 | `Anacom` to `app-room` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 247 | `App4Life` to `Architecting the New Enterprise` | 60.0 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 249 | `Architects of the Cloud` to `AskGrip` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 248 | `Askhub` to `AuditPro.ai` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 248 | `AuditPulse` to `Avise Reporting` | 60.0 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 251 | `Avisi Cloud - Managed Kubernetes` to `Banfico` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 246 | `Bangmetric` to `BenchGen` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 245 | `BenchInsight` to `Billpass` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 248 | `BillPilot` to `Blockchain Development Company` | 59.9 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 246 | `Blockchain Development Company in India` to `boraworks` | 60.0 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 248 | `BorderAudit` to `Bry` | 60.0 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 245 | `Bryant Technologies` to `Caber` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 248 | `CabFlow` to `CarDeal365` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 247 | `Cardeleine` to `Centauri Systems` | 60.0 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 247 | `Center of Research and Development` to `ChequePot` | 60.3 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 247 | `ChequePro` to `CLAYMIND` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-023.md) |
+| **Part 024** | 245 | `Clayto` to `CloudExpress` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-024.md) |
+| **Part 025** | 248 | `CloudFashion` to `Codetrail Technologies` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-025.md) |
+| **Part 026** | 245 | `Codetrex Infotech` to `Complice WEB` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-026.md) |
+| **Part 027** | 241 | `Complifly` to `CONVEK` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-027.md) |
+| **Part 028** | 247 | `ConventionSuite` to `CPB` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-028.md) |
+| **Part 029** | 244 | `CPC Brasil` to `cTudis` | 60.0 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-029.md) |
+| **Part 030** | 214 | `CTX` to `CybeDefend` | 60.1 KB | [Browse 214 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-030.md) |
+| **Part 031** | 247 | `Cyber` to `Datacor Feed ERP` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-031.md) |
+| **Part 032** | 248 | `datacor.es` to `Decky AI` | 60.0 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-032.md) |
+| **Part 033** | 249 | `Declarando` to `Devmania` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-033.md) |
+| **Part 034** | 243 | `DevMar` to `Dimensional Analytics` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-034.md) |
+| **Part 035** | 245 | `Dimensions RM` to `Dome ERP Implementation & Custom Integrations` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-035.md) |
+| **Part 036** | 248 | `Dome Systems` to `Duplo` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-036.md) |
+| **Part 037** | 241 | `Durable` to `EasyPost Enterprise` | 60.1 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-037.md) |
+| **Part 038** | 250 | `EasyPractice` to `eFit Financial` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-038.md) |
+| **Part 039** | 247 | `eFleetAdmin` to `emediagroup` | 60.0 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-039.md) |
+| **Part 040** | 236 | `emediaone` to `Enterprise VDI Platform - Hybrid Multi-Cloud` | 60.2 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-040.md) |
+| **Part 041** | 241 | `Enterprise Workflow Solutions` to `Erply` | 60.1 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-041.md) |
+| **Part 042** | 248 | `ERPmine` to `EverythingCloud FinOps Platform` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-042.md) |
+| **Part 043** | 249 | `EveryTools` to `ezInvoice` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-043.md) |
+| **Part 044** | 248 | `ezis` to `Fatura Entegratör` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-044.md) |
+| **Part 045** | 249 | `Fatura Go` to `Fincorex` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-045.md) |
+| **Part 046** | 248 | `FinCrew` to `FlatFilePro` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-046.md) |
+| **Part 047** | 249 | `flatkey.ai` to `FMS Solutions` | 60.0 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-047.md) |
+| **Part 048** | 247 | `FMX Soluções` to `Freestyle` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-048.md) |
+| **Part 049** | 249 | `Freewebstore` to `Gali` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-049.md) |
+| **Part 050** | 250 | `Gallafy` to `GetDeny` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-050.md) |
+| **Part 051** | 246 | `GetFinn` to `Goldfinger Holdings` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-051.md) |
+| **Part 052** | 247 | `GoldKey` to `grisbi.com` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-052.md) |
+| **Part 053** | 249 | `GRiT EDI and e-invoicing` to `HandwerksFlow` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-053.md) |
+| **Part 054** | 248 | `HandyCafe Gamer` to `heydecks` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-054.md) |
+| **Part 055** | 249 | `Heydev.ai` to `Housecarl AuthZ` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-055.md) |
+| **Part 056** | 250 | `Houseler` to `Ibml` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-056.md) |
+| **Part 057** | 250 | `Ibo Consoft Srl` to `Impartial AI Tech` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-057.md) |
+| **Part 058** | 243 | `Imper Consult Website` to `Infovisa` | 60.0 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-058.md) |
+| **Part 059** | 246 | `Infovista` to `Inteleto` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-059.md) |
+| **Part 060** | 243 | `Inteliblue` to `InvoiceFeed` | 60.0 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-060.md) |
+| **Part 061** | 248 | `invoicefetcher` to `IT ERP Systems` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-061.md) |
+| **Part 062** | 250 | `IT HIT` to `JKR Solutions` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-062.md) |
+| **Part 063** | 249 | `JLO Labs` to `Kaliun` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-063.md) |
+| **Part 064** | 249 | `KaliWeb CRM and ERP Applications` to `Kickbox` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-064.md) |
+| **Part 065** | 251 | `kicked.ro` to `Komutel` | 60.2 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-065.md) |
+| **Part 066** | 252 | `Komyosys` to `LaborWise` | 60.1 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-066.md) |
+| **Part 067** | 247 | `LabPro` to `Ledgentic` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-067.md) |
+| **Part 068** | 248 | `LedgeOS` to `Limova AI Agents` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-068.md) |
+| **Part 069** | 248 | `Limozoft` to `Logisys` | 60.0 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-069.md) |
+| **Part 070** | 247 | `Logitrac` to `Mabadive` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-070.md) |
+| **Part 071** | 246 | `Macabacus` to `maplab.ai` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-071.md) |
+| **Part 072** | 243 | `Maple Wave AI` to `McLeod PowerBroker` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-072.md) |
+| **Part 073** | 248 | `MCLY Technology` to `metacards.net` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-073.md) |
+| **Part 074** | 243 | `Metacarp` to `Minitap` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-074.md) |
+| **Part 075** | 246 | `Minno Systems` to `Moloni ON` | 60.0 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-075.md) |
+| **Part 076** | 249 | `Moltline Studio` to `Mukil's Software` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-076.md) |
+| **Part 077** | 249 | `Mulmoware` to `Nand AI Context Engine` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-077.md) |
+| **Part 078** | 249 | `Nandalala Infotech` to `Netset Ecommerce Development & Integration` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-078.md) |
+| **Part 079** | 246 | `NetSfere` to `NexVue (now Net at Work)` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-079.md) |
+| **Part 080** | 250 | `NexWave ERP` to `Northvane` | 60.0 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-080.md) |
+| **Part 081** | 250 | `Northwest Data Designs` to `O'Reilly Media` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-081.md) |
+| **Part 082** | 247 | `O.C. Tanner` to `Omnira Systems` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-082.md) |
+| **Part 083** | 248 | `OmniRealm Ecosystem` to `Opendsi` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-083.md) |
+| **Part 084** | 249 | `OpendTect` to `OrderPiQR` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-084.md) |
+| **Part 085** | 251 | `OrderPort` to `Pacemo` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-085.md) |
+| **Part 086** | 246 | `Pacific` to `Patnu` | 60.0 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-086.md) |
+| **Part 087** | 249 | `Patriot Software` to `peoplekey` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-087.md) |
+| **Part 088** | 247 | `PeopleParity ERP Suite` to `Pipeless` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-088.md) |
+| **Part 089** | 250 | `Pipeline Wise CRM` to `POM Collect` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-089.md) |
+| **Part 090** | 245 | `Pomba Studio` to `Presight Persona` | 60.0 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-090.md) |
+| **Part 091** | 243 | `Presight Solutions AS` to `Profluo Intelligent Document Processing` | 60.2 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-091.md) |
+| **Part 092** | 245 | `profor software` to `Publit` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-092.md) |
+| **Part 093** | 250 | `publuence ai AI Visibility` to `QuansonTech` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-093.md) |
+| **Part 094** | 247 | `Quant Technology Group` to `Raima Integration Technologies` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-094.md) |
+| **Part 095** | 245 | `Rainbow` to `ReconArt` | 60.0 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-095.md) |
+| **Part 096** | 246 | `Reconcile.ly` to `RentRedi` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-096.md) |
+| **Part 097** | 249 | `Rentroom` to `Rhezar` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-097.md) |
+| **Part 098** | 250 | `RHHUB · BPO de Benefícios operado por IA` to `Root Record` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-098.md) |
+| **Part 099** | 249 | `Root16 Reply` to `SafariPMS` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-099.md) |
+| **Part 100** | 242 | `Safe AI` to `SavvyWise` | 60.2 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-100.md) |
+| **Part 101** | 246 | `SavWin One` to `SecondDNS` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-101.md) |
+| **Part 102** | 246 | `Seconize` to `seonumi` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-102.md) |
+| **Part 103** | 248 | `SEOpital` to `SheetMyBank` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-103.md) |
+| **Part 104** | 250 | `SheetRecon` to `Silk Labs` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-104.md) |
+| **Part 105** | 244 | `Silkline` to `Skills Caravan` | 60.0 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-105.md) |
+| **Part 106** | 243 | `Skills Intelligence Platform by Gigged AI` to `SmartStream ERP Solutions` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-106.md) |
+| **Part 107** | 248 | `SmartSuite` to `Software Cookie` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-107.md) |
+| **Part 108** | 242 | `Software corporativo sob medida e APIs` to `Sovaria` | 60.1 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-108.md) |
+| **Part 109** | 247 | `Sovellon` to `Stack Technologies` | 60.0 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-109.md) |
+| **Part 110** | 246 | `Stack360` to `Storelift` | 60.0 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-110.md) |
+| **Part 111** | 250 | `StorenShipFast` to `Sup Bot` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-111.md) |
+| **Part 112** | 247 | `SUP Tecnologia` to `SynapseX` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-112.md) |
+| **Part 113** | 250 | `Synapss` to `TakeNote` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-113.md) |
+| **Part 114** | 249 | `TakeYourSite` to `Tealy` | 60.1 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-114.md) |
+| **Part 115** | 247 | `Team` to `Tenderfy` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-115.md) |
+| **Part 116** | 241 | `TenderLead` to `TheReader.AI` | 60.0 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-116.md) |
+| **Part 117** | 249 | `Thermist Add-in` to `TMG` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-117.md) |
+| **Part 118** | 250 | `Tmotions` to `TrafficX` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-118.md) |
+| **Part 119** | 246 | `TRAFFIQX e-invoicing` to `Triple Innovations` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-119.md) |
+| **Part 120** | 248 | `Tripledot Custom Enterprise & SaaS Platforms` to `Typka` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-120.md) |
+| **Part 121** | 250 | `Typless` to `Upgradotel` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-121.md) |
+| **Part 122** | 250 | `Uphance` to `VARIO Pharma` | 60.0 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-122.md) |
+| **Part 123** | 253 | `VARIO Verkauf` to `Verify Ref` | 60.1 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-123.md) |
+| **Part 124** | 250 | `VerifyMailHQ` to `Vireonix AI API` | 60.2 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-124.md) |
+| **Part 125** | 246 | `Virgosol` to `voolsylock` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-125.md) |
+| **Part 126** | 247 | `Vopway` to `Web creators` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-126.md) |
+| **Part 127** | 244 | `Web Dev Services` to `Wibes` | 60.0 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-127.md) |
+| **Part 128** | 249 | `WiCAM` to `Wp Nota` | 60.0 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-128.md) |
+| **Part 129** | 250 | `WP Smarto` to `YaadBooks` | 60.0 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-129.md) |
+| **Part 130** | 252 | `Yaana Technologies` to `zede.ai` | 60.2 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-130.md) |
+| **Part 131** | 251 | `Zedek` to `ZoomCharts` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-131.md) |
+| **Part 132** | 98 | `Zoomnearby Studio` to `👑 ☜ ᖇᗩᑎKoᒪOgy` | 24.4 KB | [Browse 98 Tools](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/stacks/part-132.md) |
 
 ---
 
