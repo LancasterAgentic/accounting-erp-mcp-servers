@@ -18,6 +18,28 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Accounting & ERP by Business Sub-Category (12 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/accounting-erp/](https://lancasteragentic.github.io/accounting-erp/) and live at [https://universalmcp.app/category/erp-and-accounting](https://universalmcp.app/category/erp-and-accounting):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Small Business Bookkeeping & Cloud Accounting](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/small-business-bookkeeping-mcp-servers.md)** | 2,795 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/small-business-bookkeeping/) |
+| **[Mid-Market & Enterprise ERP Systems](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/mid-market-erp-mcp-servers.md)** | 5,204 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/mid-market-erp/) |
+| **[Tax, CPA Firms & Practice Management](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/tax-cpa-firms-mcp-servers.md)** | 1,034 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/tax-cpa-firms/) |
+| **[Accounts Payable (AP) & Bill Pay Automation](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/accounts-payable-automation-mcp-servers.md)** | 192 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/accounts-payable-automation/) |
+| **[Accounts Receivable (AR), Invoicing & Collections](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/accounts-receivable-invoicing-mcp-servers.md)** | 3,942 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/accounts-receivable-invoicing/) |
+| **[Corporate Cards, Expense & Spend Management](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/expense-spend-management-mcp-servers.md)** | 856 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/expense-spend-management/) |
+| **[Month-End Close & Multi-Entity Consolidation](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/financial-close-consolidation-mcp-servers.md)** | 514 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/financial-close-consolidation/) |
+| **[FP&A, Budgeting & Cash Flow Forecasting](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/fpna-budgeting-forecasting-mcp-servers.md)** | 906 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/fpna-budgeting-forecasting/) |
+| **[Fixed Assets, Depreciation & Lease Accounting](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/fixed-asset-lease-accounting-mcp-servers.md)** | 75 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/fixed-asset-lease-accounting/) |
+| **[Treasury, Cash Management & Multi-Currency](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/multi-entity-treasury-mcp-servers.md)** | 207 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/multi-entity-treasury/) |
+| **[Nonprofit, Church & Fund Accounting](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/nonprofit-fund-accounting-mcp-servers.md)** | 86 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/nonprofit-fund-accounting/) |
+| **[Audit, SOX Compliance & Internal Controls](https://github.com/LancasterAgentic/accounting-erp-mcp-servers/blob/main/industries/audit-internal-controls-mcp-servers.md)** | 1,414 | [Docs Page](https://lancasteragentic.github.io/accounting-erp/audit-internal-controls/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Accounting & ERP Software Integrations
 
 | Software | Category | Description | Connect |
